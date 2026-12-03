@@ -13,28 +13,28 @@
 @font-face{font-family:Man;src:url(/go/fonts/manrope.woff2) format("woff2");font-weight:200 800;font-display:swap}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{background:#121212;color:#fff;font:400 16px/1.45 Man,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-.wrap{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1fr;min-height:100svh}
-.hero{position:relative;min-height:34svh;background:#000 center/cover no-repeat}
+.wrap{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr);min-height:100svh}
+.hero{position:relative;min-height:25svh;background:#000 center/cover no-repeat}
 .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,18,18,.55) 0%,rgba(18,18,18,0) 35%,rgba(18,18,18,.15) 60%,#121212 100%)}
 .logo{position:absolute;z-index:2;top:max(18px,env(safe-area-inset-top));left:22px;width:132px}
-main{padding:0 22px 28px;margin-top:-56px;position:relative;z-index:3}
+main{padding:0 18px 24px;margin-top:-52px;position:relative;z-index:3;min-width:0}
 h1{font:650 clamp(28px,7.4vw,46px)/1.06 Unb,sans-serif;letter-spacing:-.01em}
-.sub{margin-top:12px;color:#d9d6cf;font-size:15.5px;max-width:34em}
-form{margin-top:22px;display:grid;gap:18px}
-.q{font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#bdb8ae;margin-bottom:9px}
-.chips{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.chips.s{grid-template-columns:1fr 1fr 1fr}
-.chip{min-height:50px;padding:10px 12px;border:1px solid rgba(255,255,255,.18);background:transparent;color:#fff;font:600 15px Man,sans-serif;text-align:left;border-radius:10px;cursor:pointer;transition:border-color .15s,background .15s}
-.chip.std{display:flex;flex-direction:column;gap:2px;min-height:62px}
+.sub{margin-top:8px;color:#d9d6cf;font-size:15px;max-width:34em}
+form{margin-top:16px;display:grid;gap:13px}form>*{min-width:0}
+.q{font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#bdb8ae;margin-bottom:7px}
+.chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.chips.s{grid-template-columns:repeat(3,minmax(0,1fr))}
+.chip{min-height:46px;padding:8px 11px;min-width:0;border:1px solid rgba(255,255,255,.18);background:transparent;color:#fff;font:600 15px Man,sans-serif;text-align:left;border-radius:10px;cursor:pointer;transition:border-color .15s,background .15s}
+.chip.std{display:flex;flex-direction:column;gap:1px;min-height:56px}
 .chip.std b{font-weight:700}.chip.std span{font-weight:400;font-size:12px;color:#a9a49a;line-height:1.25}
 .chip[aria-pressed=true]{border-color:#fff;background:rgba(255,255,255,.1)}
 .chip[aria-pressed=true] span{color:#d9d6cf}
-.f{display:grid;gap:6px}
+.f{display:grid;gap:5px;min-width:0}
 .f label{font-size:13px;color:#bdb8ae}.f label i{font-style:normal;color:#77736b}
-.f input{height:54px;padding:0 15px;background:#0b0b0b;border:1px solid rgba(255,255,255,.18);border-radius:10px;color:#fff;font:500 17px Man,sans-serif;outline:none}
+.f input{width:100%;min-width:0;height:50px;padding:0 15px;background:#0b0b0b;border:1px solid rgba(255,255,255,.18);border-radius:10px;color:#fff;font:500 17px Man,sans-serif;outline:none}
 .f input:focus{border-color:#fff}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.btn{height:58px;border:0;border-radius:10px;background:#fff;color:#121212;font:700 17px Man,sans-serif;cursor:pointer;margin-top:2px}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.btn{width:100%;height:56px;border:0;border-radius:10px;background:#fff;color:#121212;font:700 17px Man,sans-serif;cursor:pointer;margin-top:2px}
 .btn:active{transform:translateY(1px)}.btn[disabled]{opacity:.6}
 .note{font-size:13.5px;color:#bdb8ae;text-align:center}
 .msg{display:none;font-size:14px;color:#ff8a8a}
@@ -59,13 +59,13 @@ form{margin-top:22px;display:grid;gap:18px}
  <main>
   <div id="formbox">
    <h1>Free measurement<br>& renovation quote</h1>
-   <p class="sub">Warsaw and around. Leave your number, we’ll call back and book the measurement. We speak English.</p>
+   <p class="sub">Warsaw area. Leave your number, we’ll call you back. We speak English.</p>
    <form id="f" novalidate>
     <div><div class="q">What are we renovating?</div><div class="chips"><button type="button" class="chip" data-g="type" data-v="Mieszkanie pod klucz">Apartment</button><button type="button" class="chip" data-g="type" data-v="Łazienka">Bathroom</button><button type="button" class="chip" data-g="type" data-v="Dom">House</button><button type="button" class="chip" data-g="type" data-v="Lokal / biuro">Commercial / office</button></div></div>
     <div><div class="q">Standard</div><div class="chips s"><button type="button" class="chip std" data-g="std" data-v="Komfort"><b>Komfort</b><span>solid and sensible</span></button><button type="button" class="chip std" data-g="std" data-v="Komfort+"><b>Komfort+</b><span>more detail</span></button><button type="button" class="chip std" data-g="std" data-v="Premium"><b>Premium</b><span>full design and detail</span></button></div></div>
     <div class="row">
      <div class="f"><label for="n">Name</label><input id="n" name="name" autocomplete="given-name" required></div>
-     <div class="f"><label for="a">District / town <i>· optional</i></label><input id="a" name="address" autocomplete="address-level2" placeholder="e.g. Mokotów"></div>
+     <div class="f"><label for="a">District <i>· optional</i></label><input id="a" name="address" autocomplete="address-level2" placeholder="e.g. Mokotów"></div>
     </div>
     <div class="f"><label for="p">Phone</label><input id="p" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+48 500 100 200" required></div>
     <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -92,7 +92,7 @@ form{margin-top:22px;display:grid;gap:18px}
  function pick(g,v){S[g]=v;[].forEach.call(document.querySelectorAll('.chip[data-g="'+g+'"]'),function(b){b.setAttribute('aria-pressed',b.getAttribute('data-v')===v)});if(g==='std')hero(v)}
  [].forEach.call(document.querySelectorAll('.chip'),function(b){b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){pick(b.getAttribute('data-g'),b.getAttribute('data-v'))})});
  pick('std',pre||'Komfort+');if(/lazienk|bath|ванн/.test(c))pick('type','Łazienka');
- var f=document.getElementById('f'),m=document.getElementById('m'),btn=document.getElementById('b'),busy=false;
+ var f=document.getElementById('f'),m=document.getElementById('m'),btn=document.getElementById('b'),busy=false,BT=btn.textContent;
  function err(t,el){m.textContent=t;m.style.display='block';if(el)el.focus()}
  f.addEventListener('submit',function(e){
   e.preventDefault();if(busy)return;m.style.display='none';
@@ -103,8 +103,8 @@ form{margin-top:22px;display:grid;gap:18px}
   var fd=new FormData(),d={form:'wycena',name:name,phone:phone,address:f.elements['address'].value.trim(),website:f.elements['website'].value,type:S.type,extras:'Standard: '+S.std,message:'Landing reklama /go/'+L+'/ · standard '+S.std,page:location.pathname,lang:L};
   for(var k in U)d[k]=U[k];for(k in d)if(d[k])fd.append(k,d[k]);
   busy=true;btn.disabled=true;btn.textContent=M.sending;
-  fetch(API,{method:'POST',body:fd}).then(function(r){if(!r.ok)throw r;document.getElementById('formbox').style.display='none';document.getElementById('ok').style.display='block';window.scrollTo(0,0);try{if(window.fbq)fbq('track','Lead')}catch(x){}})
-  .catch(function(){busy=false;btn.disabled=false;btn.textContent='Send, we’ll call you';err(M.e_net)});
+  fetch(API,{method:'POST',body:fd}).then(function(r){if(r.status===400||r.status===422){busy=false;btn.disabled=false;btn.textContent=BT;err(M.e_phone,f.elements['phone']);return}if(!r.ok)throw r;document.getElementById('formbox').style.display='none';document.getElementById('ok').style.display='block';window.scrollTo(0,0);try{if(window.fbq)fbq('track','Lead')}catch(x){}})
+  .catch(function(){busy=false;btn.disabled=false;btn.textContent=BT;err(M.e_net)});
  });
 })();
 </script>
