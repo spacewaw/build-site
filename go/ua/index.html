@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Безкоштовний замір і кошторис ремонту | SPACE.WAW Build</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#121212">
+<link rel="icon" href="/favicon-32.png">
+<link rel="preload" href="/go/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Unb;src:url(/go/fonts/unbounded.woff2) format("woff2");font-weight:200 900;font-display:swap}
+@font-face{font-family:Man;src:url(/go/fonts/manrope.woff2) format("woff2");font-weight:200 800;font-display:swap}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#121212;color:#fff;font:400 16px/1.45 Man,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1fr;min-height:100svh}
+.hero{position:relative;min-height:34svh;background:#000 center/cover no-repeat}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,18,18,.55) 0%,rgba(18,18,18,0) 35%,rgba(18,18,18,.15) 60%,#121212 100%)}
+.logo{position:absolute;z-index:2;top:max(18px,env(safe-area-inset-top));left:22px;width:132px}
+main{padding:0 22px 28px;margin-top:-56px;position:relative;z-index:3}
+h1{font:650 clamp(28px,7.4vw,46px)/1.06 Unb,sans-serif;letter-spacing:-.01em}
+.sub{margin-top:12px;color:#d9d6cf;font-size:15.5px;max-width:34em}
+form{margin-top:22px;display:grid;gap:18px}
+.q{font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#bdb8ae;margin-bottom:9px}
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.chips.s{grid-template-columns:1fr 1fr 1fr}
+.chip{min-height:50px;padding:10px 12px;border:1px solid rgba(255,255,255,.18);background:transparent;color:#fff;font:600 15px Man,sans-serif;text-align:left;border-radius:10px;cursor:pointer;transition:border-color .15s,background .15s}
+.chip.std{display:flex;flex-direction:column;gap:2px;min-height:62px}
+.chip.std b{font-weight:700}.chip.std span{font-weight:400;font-size:12px;color:#a9a49a;line-height:1.25}
+.chip[aria-pressed=true]{border-color:#fff;background:rgba(255,255,255,.1)}
+.chip[aria-pressed=true] span{color:#d9d6cf}
+.f{display:grid;gap:6px}
+.f label{font-size:13px;color:#bdb8ae}.f label i{font-style:normal;color:#77736b}
+.f input{height:54px;padding:0 15px;background:#0b0b0b;border:1px solid rgba(255,255,255,.18);border-radius:10px;color:#fff;font:500 17px Man,sans-serif;outline:none}
+.f input:focus{border-color:#fff}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.btn{height:58px;border:0;border-radius:10px;background:#fff;color:#121212;font:700 17px Man,sans-serif;cursor:pointer;margin-top:2px}
+.btn:active{transform:translateY(1px)}.btn[disabled]{opacity:.6}
+.note{font-size:13.5px;color:#bdb8ae;text-align:center}
+.msg{display:none;font-size:14px;color:#ff8a8a}
+.rodo{margin-top:18px;font-size:11.5px;color:#6f6b64;line-height:1.4}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.ok{display:none;padding:28px 0}
+.ok h2{font:650 34px/1.1 Unb,sans-serif}.ok p{margin:12px 0 22px;color:#d9d6cf}
+.ok a{display:flex;align-items:center;justify-content:center;height:56px;border:1px solid #fff;border-radius:10px;color:#fff;text-decoration:none;font-weight:700}
+.tel{display:block;margin-top:14px;text-align:center;color:#bdb8ae;font-size:14px;text-decoration:none}
+@media(min-width:900px){
+ .wrap{grid-template-columns:1.1fr 1fr;align-items:stretch}
+ .hero{min-height:100svh;position:sticky;top:0}
+ .hero:after{background:linear-gradient(90deg,rgba(18,18,18,0) 60%,#121212 100%),linear-gradient(180deg,rgba(18,18,18,.5),rgba(18,18,18,0) 30%)}
+ main{margin:0;padding:72px 48px 40px;align-self:center}
+ .logo{left:36px;top:30px;width:150px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+ <div class="hero" id="hero"><img class="logo" src="/go/logo.svg" alt="SPACE.WAW Build"></div>
+ <main>
+  <div id="formbox">
+   <h1>Безкоштовний замір<br>і кошторис ремонту</h1>
+   <p class="sub">Варшава та околиці. Залиште номер, ми передзвонимо і домовимося про замір. Говоримо українською.</p>
+   <form id="f" novalidate>
+    <div><div class="q">Що ремонтуємо?</div><div class="chips"><button type="button" class="chip" data-g="type" data-v="Mieszkanie pod klucz">Квартира</button><button type="button" class="chip" data-g="type" data-v="Łazienka">Ванна</button><button type="button" class="chip" data-g="type" data-v="Dom">Будинок</button><button type="button" class="chip" data-g="type" data-v="Lokal / biuro">Приміщення / офіс</button></div></div>
+    <div><div class="q">Стандарт</div><div class="chips s"><button type="button" class="chip std" data-g="std" data-v="Komfort"><b>Komfort</b><span>надійно і розумно</span></button><button type="button" class="chip std" data-g="std" data-v="Komfort+"><b>Komfort+</b><span>більше деталей</span></button><button type="button" class="chip std" data-g="std" data-v="Premium"><b>Premium</b><span>повний проєкт і деталі</span></button></div></div>
+    <div class="row">
+     <div class="f"><label for="n">Ім'я</label><input id="n" name="name" autocomplete="given-name" required></div>
+     <div class="f"><label for="a">Район / місто <i>· необов'язково</i></label><input id="a" name="address" autocomplete="address-level2" placeholder="напр. Mokotów"></div>
+    </div>
+    <div class="f"><label for="p">Телефон</label><input id="p" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+48 500 100 200" required></div>
+    <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="msg" id="m" role="alert"></div>
+    <button class="btn" id="b" type="submit">Надіслати, ми передзвонимо</button>
+    <p class="note">Без зобов'язань. Замір і кошторис безкоштовні.</p>
+   </form>
+   <a class="tel" href="tel:+48883013590">+48 883 013 590</a>
+  </div>
+  <div class="ok" id="ok" role="status">
+   <h2>Дякуємо!</h2><p>Ми отримали вашу заявку. Передзвонимо, щоб домовитися про безкоштовний замір.</p><a href="tel:+48883013590">Зателефонувати · +48 883 013 590</a>
+  </div>
+  <p class="rodo">Адміністратор даних: SPACE.WAW Sp. z o.o., ul. Nowy Świat 33/13, Варшава. Дані використовуємо лише для зв’язку щодо кошторису.</p>
+ </main>
+</div>
+<script>
+(function(){
+ var API='https://api.spacewaw.pl/api/v1/miniapp/build-lead/',L='ua',M={"e_phone": "Вкажіть номер телефону, напр. +48 500 100 200.", "e_type": "Оберіть, що ремонтуємо.", "e_name": "Вкажіть ім'я.", "sending": "Надсилаємо…", "e_net": "Не вдалося надіслати. Зателефонуйте: +48 883 013 590."},S={type:'',std:''};
+ var q=new URLSearchParams(location.search),U={};
+ ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid'].forEach(function(k){var v=q.get(k);try{if(v)sessionStorage.setItem(k,v);else v=sessionStorage.getItem(k)}catch(e){}if(v)U[k]=v});
+ var c=(q.get('std')||U.utm_content||'').toLowerCase(),pre=/komfortplus|komfort\+/.test(c)?'Komfort+':/premium/.test(c)?'Premium':/komfort/.test(c)?'Komfort':'';
+ var img={'Komfort':'hero_living','Komfort+':'hero_bath','Premium':'hero_lux'};
+ function hero(v){document.getElementById('hero').style.backgroundImage='url(/go/'+(img[v]||'hero_living')+'.jpg)'}
+ function pick(g,v){S[g]=v;[].forEach.call(document.querySelectorAll('.chip[data-g="'+g+'"]'),function(b){b.setAttribute('aria-pressed',b.getAttribute('data-v')===v)});if(g==='std')hero(v)}
+ [].forEach.call(document.querySelectorAll('.chip'),function(b){b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){pick(b.getAttribute('data-g'),b.getAttribute('data-v'))})});
+ pick('std',pre||'Komfort+');if(/lazienk|bath|ванн/.test(c))pick('type','Łazienka');
+ var f=document.getElementById('f'),m=document.getElementById('m'),btn=document.getElementById('b'),busy=false;
+ function err(t,el){m.textContent=t;m.style.display='block';if(el)el.focus()}
+ f.addEventListener('submit',function(e){
+  e.preventDefault();if(busy)return;m.style.display='none';
+  var name=f.elements['name'].value.trim(),phone=f.elements['phone'].value.trim();
+  if(!S.type){err(M.e_type);return}
+  if(!name){err(M.e_name,f.elements['name']);return}
+  if(phone.replace(/\D/g,'').length<9){err(M.e_phone,f.elements['phone']);return}
+  var fd=new FormData(),d={form:'wycena',name:name,phone:phone,address:f.elements['address'].value.trim(),website:f.elements['website'].value,type:S.type,extras:'Standard: '+S.std,message:'Landing reklama /go/'+L+'/ · standard '+S.std,page:location.pathname,lang:L};
+  for(var k in U)d[k]=U[k];for(k in d)if(d[k])fd.append(k,d[k]);
+  busy=true;btn.disabled=true;btn.textContent=M.sending;
+  fetch(API,{method:'POST',body:fd}).then(function(r){if(!r.ok)throw r;document.getElementById('formbox').style.display='none';document.getElementById('ok').style.display='block';window.scrollTo(0,0);try{if(window.fbq)fbq('track','Lead')}catch(x){}})
+  .catch(function(){busy=false;btn.disabled=false;btn.textContent='Надіслати, ми передзвонимо';err(M.e_net)});
+ });
+})();
+</script>
+</body>
+</html>
