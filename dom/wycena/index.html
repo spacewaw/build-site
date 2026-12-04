@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pl">
+<html data-sec="dom" lang="pl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -12,9 +12,9 @@
 <meta property="og:image" content="https://build.spacewaw.pl/assets/sienna-1.jpg">
 <meta name="theme-color" content="#0a0a0a">
 <link rel="icon" href="../../favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png"><link rel="apple-touch-icon" href="../../apple-touch-icon.png"><link rel="manifest" href="../../site.webmanifest">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/site.css?v=mwntobh1">
+
+
+<link rel="stylesheet" href="../../assets/site.css?v=b3">
 <style>
 body{margin:0;background:#0a0a0a}
 a{color:inherit;text-decoration:none}a:hover{color:#ffffff}
@@ -27,13 +27,12 @@ input::placeholder,textarea::placeholder{color:#7d7b77}
 <body>
 <div id="root">
 
-<div class="slate" style="font-family: Inter, system-ui, sans-serif; color: #f2f1ee; min-height: 100vh">
+<div class="slate" style="font-family: Man, system-ui, sans-serif; color: #f2f1ee; min-height: 100vh">
 
   <header style="border-bottom: 1px solid rgba(255,255,255,0.06); background: rgba(10,10,10,0.6)">
     <div style="max-width: 1320px; margin: 0 auto; padding: 14px clamp(20px, 4vw, 40px); display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px">
       <a href="../../dom/?v=mwntobh1" style="display: flex; flex-direction: column; line-height: 1; margin-right: auto">
-        <span style="font-size: 17px; font-weight: 500; letter-spacing: 0.28em">SPACE.WAW</span>
-        <span style="font-size: 9px; font-weight: 500; letter-spacing: 0.6em; margin-top: 5px; color: #a8a6a1">BUILD</span>
+        <img class="lg" src="/assets/logo-dom-white.svg" alt="SPACE.WAW Build" height="52" style="height:52px;width:auto;display:block;margin:-8px 0">
       </a>
       <a href="tel:+48883013590" style="min-height: 44px; display: flex; align-items: center; font-size: 15px">+48 883 013 590</a>
       <a href="../../dom/?v=mwntobh1" style="height: 44px; padding: 0 18px; border-radius: 22px; border: 1px solid rgba(255,255,255,0.2); font-size: 14px; display: flex; align-items: center">Zamknij</a>
@@ -47,25 +46,25 @@ input::placeholder,textarea::placeholder{color:#7d7b77}
           <span style="height: 3px; background: #f2f1ee"></span><span style="height: 3px; background: rgba(255,255,255,0.14)"></span><span style="height: 3px; background: rgba(255,255,255,0.14)"></span><span style="height: 3px; background: rgba(255,255,255,0.14)"></span>
         </div>
         <span style="font-size: 13px; color: #8c8a86">Krok 1 z 4</span>
-        <h1 style="margin: 0; font-size: clamp(30px, 3.4vw, 48px); font-weight: 300; letter-spacing: -0.02em; line-height: 1.1">Co remontujemy?</h1>
+        <h1 class="hd" style="margin: 0; font-size: clamp(30px, 3.4vw, 48px); font-weight: 300; letter-spacing: -0.02em; line-height: 1.1">Co remontujemy?</h1>
       </div>
 
       
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px">
           
-            <button data-onclick="0" aria-pressed="true" style="min-height: 120px; padding: 20px; border: 1px solid #b9475a; background: rgba(126,31,46,0.16); color: #f2f1ee; text-align: left; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; font-family: Inter, sans-serif">
+            <button data-onclick="0" aria-pressed="true" style="min-height: 120px; padding: 20px; border: 1px solid #b9475a; background: rgba(126,31,46,0.16); color: #f2f1ee; text-align: left; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; font-family: Man, sans-serif">
               <span style="font-size: 19px">Mieszkanie pod klucz</span><span style="font-size: 13px; color: #a8a6a1; line-height: 1.5">Kompleksowy remont z instalacjami</span>
             </button>
           
-            <button data-onclick="1" aria-pressed="false" style="min-height: 120px; padding: 20px; border: 1px solid rgba(255,255,255,0.14); background: transparent; color: #f2f1ee; text-align: left; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; font-family: Inter, sans-serif">
+            <button data-onclick="1" aria-pressed="false" style="min-height: 120px; padding: 20px; border: 1px solid rgba(255,255,255,0.14); background: transparent; color: #f2f1ee; text-align: left; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; font-family: Man, sans-serif">
               <span style="font-size: 19px">Łazienka</span><span style="font-size: 13px; color: #a8a6a1; line-height: 1.5">Od pustych ścian do białego montażu</span>
             </button>
           
-            <button data-onclick="2" aria-pressed="false" style="min-height: 120px; padding: 20px; border: 1px solid rgba(255,255,255,0.14); background: transparent; color: #f2f1ee; text-align: left; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; font-family: Inter, sans-serif">
+            <button data-onclick="2" aria-pressed="false" style="min-height: 120px; padding: 20px; border: 1px solid rgba(255,255,255,0.14); background: transparent; color: #f2f1ee; text-align: left; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; font-family: Man, sans-serif">
               <span style="font-size: 19px">Dom</span><span style="font-size: 13px; color: #a8a6a1; line-height: 1.5">Wykończenie lub remont domu</span>
             </button>
           
-            <button data-onclick="3" aria-pressed="false" style="min-height: 120px; padding: 20px; border: 1px solid rgba(255,255,255,0.14); background: transparent; color: #f2f1ee; text-align: left; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; font-family: Inter, sans-serif">
+            <button data-onclick="3" aria-pressed="false" style="min-height: 120px; padding: 20px; border: 1px solid rgba(255,255,255,0.14); background: transparent; color: #f2f1ee; text-align: left; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; font-family: Man, sans-serif">
               <span style="font-size: 19px">Lokal / biuro</span><span style="font-size: 13px; color: #a8a6a1; line-height: 1.5">Biuro, lokal usługowy lub gastronomia</span>
             </button>
           
@@ -82,7 +81,7 @@ input::placeholder,textarea::placeholder{color:#7d7b77}
 
       <div style="display: flex; justify-content: space-between; gap: 12px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.08)">
         <span data-form-msg role="alert" style="display:none;font-size:14px;line-height:1.4"></span>
-        <button data-onclick="26" style="margin-left: auto; height: 56px; padding: 0 32px; border: 0; background: #7e1f2e; color: #fff; font: 600 16px Inter, sans-serif">Dalej</button>
+        <button data-onclick="26" style="margin-left: auto; height: 56px; padding: 0 32px; border: 0; background: #7e1f2e; color: #fff; font: 600 16px Man, sans-serif">Dalej</button>
         
       </div>
     </section>
@@ -108,13 +107,12 @@ input::placeholder,textarea::placeholder{color:#7d7b77}
 </div>
 <script type="text/template" id="tpl">
 
-<div class="slate" style="font-family: Inter, system-ui, sans-serif; color: #f2f1ee; min-height: 100vh">
+<div class="slate" style="font-family: Man, system-ui, sans-serif; color: #f2f1ee; min-height: 100vh">
 
   <header style="border-bottom: 1px solid rgba(255,255,255,0.06); background: rgba(10,10,10,0.6)">
     <div style="max-width: 1320px; margin: 0 auto; padding: 14px clamp(20px, 4vw, 40px); display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px">
       <a href="../../dom/?v=mwntobh1" style="display: flex; flex-direction: column; line-height: 1; margin-right: auto">
-        <span style="font-size: 17px; font-weight: 500; letter-spacing: 0.28em">SPACE.WAW</span>
-        <span style="font-size: 9px; font-weight: 500; letter-spacing: 0.6em; margin-top: 5px; color: #a8a6a1">BUILD</span>
+        <img class="lg" src="/assets/logo-dom-white.svg" alt="SPACE.WAW Build" height="52" style="height:52px;width:auto;display:block;margin:-8px 0">
       </a>
       <a href="tel:+48883013590" style="min-height: 44px; display: flex; align-items: center; font-size: 15px">+48 883 013 590</a>
       <a href="../../dom/?v=mwntobh1" style="height: 44px; padding: 0 18px; border-radius: 22px; border: 1px solid rgba(255,255,255,0.2); font-size: 14px; display: flex; align-items: center">Zamknij</a>
@@ -128,13 +126,13 @@ input::placeholder,textarea::placeholder{color:#7d7b77}
           <sc-for list="{{bars}}" as="b" hint-placeholder-count="4"><span style="height: 3px; background: {{b.c}}"></span></sc-for>
         </div>
         <span style="font-size: 13px; color: #8c8a86">Krok {{stepNum}} z 4</span>
-        <h1 style="margin: 0; font-size: clamp(30px, 3.4vw, 48px); font-weight: 300; letter-spacing: -0.02em; line-height: 1.1">{{title}}</h1>
+        <h1 class="hd" style="margin: 0; font-size: clamp(30px, 3.4vw, 48px); font-weight: 300; letter-spacing: -0.02em; line-height: 1.1">{{title}}</h1>
       </div>
 
       <sc-if value="{{s0}}" hint-placeholder-val="{{true}}">
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px">
           <sc-for list="{{types}}" as="o" hint-placeholder-count="4">
-            <button onClick="{{o.pick}}" aria-pressed="{{o.on}}" style="min-height: 120px; padding: 20px; border: 1px solid {{o.border}}; background: {{o.bg}}; color: #f2f1ee; text-align: left; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; font-family: Inter, sans-serif">
+            <button onClick="{{o.pick}}" aria-pressed="{{o.on}}" style="min-height: 120px; padding: 20px; border: 1px solid {{o.border}}; background: {{o.bg}}; color: #f2f1ee; text-align: left; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; font-family: Man, sans-serif">
               <span style="font-size: 19px">{{o.label}}</span><span style="font-size: 13px; color: #a8a6a1; line-height: 1.5">{{o.desc}}</span>
             </button>
           </sc-for>
@@ -146,13 +144,13 @@ input::placeholder,textarea::placeholder{color:#7d7b77}
           <div style="display: flex; flex-direction: column; gap: 12px">
             <span style="font-size: 14px; color: #a8a6a1">{{areaLabel}}</span>
             <div style="display: flex; flex-wrap: wrap; gap: 8px">
-              <sc-for list="{{areas}}" as="o" hint-placeholder-count="5"><button onClick="{{o.pick}}" aria-pressed="{{o.on}}" style="height: 48px; padding: 0 20px; border-radius: 24px; border: 1px solid {{o.border}}; background: {{o.bg}}; color: {{o.color}}; font: 500 15px Inter, sans-serif">{{o.label}}</button></sc-for>
+              <sc-for list="{{areas}}" as="o" hint-placeholder-count="5"><button onClick="{{o.pick}}" aria-pressed="{{o.on}}" style="height: 48px; padding: 0 20px; border-radius: 24px; border: 1px solid {{o.border}}; background: {{o.bg}}; color: {{o.color}}; font: 500 15px Man, sans-serif">{{o.label}}</button></sc-for>
             </div>
           </div>
           <div style="display: flex; flex-direction: column; gap: 12px">
             <span style="font-size: 14px; color: #a8a6a1">{{stateLabel}}</span>
             <div style="display: flex; flex-wrap: wrap; gap: 8px">
-              <sc-for list="{{states}}" as="o" hint-placeholder-count="3"><button onClick="{{o.pick}}" aria-pressed="{{o.on}}" style="height: 48px; padding: 0 20px; border-radius: 24px; border: 1px solid {{o.border}}; background: {{o.bg}}; color: {{o.color}}; font: 500 15px Inter, sans-serif">{{o.label}}</button></sc-for>
+              <sc-for list="{{states}}" as="o" hint-placeholder-count="3"><button onClick="{{o.pick}}" aria-pressed="{{o.on}}" style="height: 48px; padding: 0 20px; border-radius: 24px; border: 1px solid {{o.border}}; background: {{o.bg}}; color: {{o.color}}; font: 500 15px Man, sans-serif">{{o.label}}</button></sc-for>
             </div>
           </div>
         </div>
@@ -163,7 +161,7 @@ input::placeholder,textarea::placeholder{color:#7d7b77}
           <div style="display: flex; flex-direction: column; gap: 10px">
             <span style="font-size: 14px; color: #a8a6a1">Standard wykończenia</span>
             <sc-for list="{{standards}}" as="o" hint-placeholder-count="3">
-            <button onClick="{{o.pick}}" aria-pressed="{{o.on}}" style="min-height: 64px; padding: 14px 20px; border: 1px solid {{o.border}}; background: {{o.bg}}; color: #f2f1ee; display: flex; justify-content: space-between; align-items: center; gap: 16px; text-align: left; font: 400 16px Inter, sans-serif">
+            <button onClick="{{o.pick}}" aria-pressed="{{o.on}}" style="min-height: 64px; padding: 14px 20px; border: 1px solid {{o.border}}; background: {{o.bg}}; color: #f2f1ee; display: flex; justify-content: space-between; align-items: center; gap: 16px; text-align: left; font: 400 16px Man, sans-serif">
               <span style="display: flex; flex-direction: column; gap: 4px"><span>{{o.label}}</span><span style="font-size: 13px; color: #8c8a86; line-height: 1.45">{{o.desc}}</span></span>
               <span style="width: 24px; height: 24px; border-radius: {{o.radius}}; border: 1.5px solid {{o.ring}}; background: {{o.dot}}; flex-shrink: 0"></span>
             </button>
@@ -172,13 +170,13 @@ input::placeholder,textarea::placeholder{color:#7d7b77}
           <div style="display: flex; flex-direction: column; gap: 12px">
             <span style="font-size: 14px; color: #a8a6a1">Kiedy chcesz zacząć?</span>
             <div style="display: flex; flex-wrap: wrap; gap: 8px">
-              <sc-for list="{{starts}}" as="o" hint-placeholder-count="3"><button onClick="{{o.pick}}" aria-pressed="{{o.on}}" style="height: 48px; padding: 0 20px; border-radius: 24px; border: 1px solid {{o.border}}; background: {{o.bg}}; color: {{o.color}}; font: 500 15px Inter, sans-serif">{{o.label}}</button></sc-for>
+              <sc-for list="{{starts}}" as="o" hint-placeholder-count="3"><button onClick="{{o.pick}}" aria-pressed="{{o.on}}" style="height: 48px; padding: 0 20px; border-radius: 24px; border: 1px solid {{o.border}}; background: {{o.bg}}; color: {{o.color}}; font: 500 15px Man, sans-serif">{{o.label}}</button></sc-for>
             </div>
           </div>
           <div style="display: flex; flex-direction: column; gap: 10px">
             <span style="font-size: 14px; color: #a8a6a1">Dodatkowo (opcjonalnie)</span>
             <sc-for list="{{extras}}" as="o" hint-placeholder-count="4">
-            <button onClick="{{o.pick}}" aria-pressed="{{o.on}}" style="min-height: 64px; padding: 14px 20px; border: 1px solid {{o.border}}; background: {{o.bg}}; color: #f2f1ee; display: flex; justify-content: space-between; align-items: center; gap: 16px; text-align: left; font: 400 16px Inter, sans-serif">
+            <button onClick="{{o.pick}}" aria-pressed="{{o.on}}" style="min-height: 64px; padding: 14px 20px; border: 1px solid {{o.border}}; background: {{o.bg}}; color: #f2f1ee; display: flex; justify-content: space-between; align-items: center; gap: 16px; text-align: left; font: 400 16px Man, sans-serif">
               <span style="display: flex; flex-direction: column; gap: 4px"><span>{{o.label}}</span><span style="font-size: 13px; color: #8c8a86; line-height: 1.45">{{o.desc}}</span></span>
               <span style="width: 24px; height: 24px; border-radius: {{o.radius}}; border: 1.5px solid {{o.ring}}; background: {{o.dot}}; flex-shrink: 0"></span>
             </button>
@@ -195,7 +193,7 @@ input::placeholder,textarea::placeholder{color:#7d7b77}
           <div style="display: flex; flex-direction: column; gap: 10px">
             <span style="font-size: 13px; color: #a8a6a1">Jak wolisz się skontaktować?</span>
             <div style="display: flex; flex-wrap: wrap; gap: 8px">
-              <sc-for list="{{contacts}}" as="o" hint-placeholder-count="3"><button onClick="{{o.pick}}" aria-pressed="{{o.on}}" style="height: 48px; padding: 0 20px; border-radius: 24px; border: 1px solid {{o.border}}; background: {{o.bg}}; color: {{o.color}}; font: 500 15px Inter, sans-serif">{{o.label}}</button></sc-for>
+              <sc-for list="{{contacts}}" as="o" hint-placeholder-count="3"><button onClick="{{o.pick}}" aria-pressed="{{o.on}}" style="height: 48px; padding: 0 20px; border-radius: 24px; border: 1px solid {{o.border}}; background: {{o.bg}}; color: {{o.color}}; font: 500 15px Man, sans-serif">{{o.label}}</button></sc-for>
             </div>
           </div>
           <div style="display: flex; flex-direction: column; gap: 8px; font-size: 13px; color: #a8a6a1">Zdjęcia lokalu (opcjonalnie, dokładniejsza wycena)
@@ -215,8 +213,8 @@ input::placeholder,textarea::placeholder{color:#7d7b77}
       </sc-if>
 
       <div style="display: flex; justify-content: space-between; gap: 12px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.08)">
-        <span data-form-msg role="alert" style="display:none;font-size:14px;line-height:1.4"></span><sc-if value="{{canBack}}" hint-placeholder-val="{{false}}"><button onClick="{{back}}" style="height: 56px; padding: 0 24px; border: 1px solid rgba(255,255,255,0.2); background: transparent; color: #f2f1ee; font: 500 15px Inter, sans-serif">Wstecz</button></sc-if>
-        <sc-if value="{{notDone}}" hint-placeholder-val="{{true}}"><button onClick="{{next}}" style="margin-left: auto; height: 56px; padding: 0 32px; border: 0; background: #7e1f2e; color: #fff; font: 600 16px Inter, sans-serif">{{nextLabel}}</button></sc-if>
+        <span data-form-msg role="alert" style="display:none;font-size:14px;line-height:1.4"></span><sc-if value="{{canBack}}" hint-placeholder-val="{{false}}"><button onClick="{{back}}" style="height: 56px; padding: 0 24px; border: 1px solid rgba(255,255,255,0.2); background: transparent; color: #f2f1ee; font: 500 15px Man, sans-serif">Wstecz</button></sc-if>
+        <sc-if value="{{notDone}}" hint-placeholder-val="{{true}}"><button onClick="{{next}}" style="margin-left: auto; height: 56px; padding: 0 32px; border: 0; background: #7e1f2e; color: #fff; font: 600 16px Man, sans-serif">{{nextLabel}}</button></sc-if>
         <sc-if value="{{done}}" hint-placeholder-val="{{false}}"><a href="../../dom/realizacje/?v=mwntobh1" style="margin-left: auto; height: 56px; padding: 0 28px; background: #f2f1ee; color: #0a0a0a; font-size: 16px; font-weight: 600; display: flex; align-items: center">Zobacz realizacje</a></sc-if>
       </div>
     </section>
@@ -240,7 +238,7 @@ input::placeholder,textarea::placeholder{color:#7d7b77}
   </main>
 </div>
 </script>
-<script src="../../assets/site.js?v=mwntobh1"></script>
+<script src="../../assets/site.js?v=b3"></script>
 <script>
 class Component extends DCLogic {
   constructor(props) { super(props); this.state = { step: 0, type: 'Mieszkanie pod klucz', area: '50-70 m²', st: 'Rynek wtórny, do remontu', std: 'Podwyższony', start: '', contact: 'Telefon', extras: [] }; }
@@ -281,5 +279,5 @@ class Component extends DCLogic {
 }
 
 DC.start(Component);</script>
-</body>
+<script src="/assets/px.js?v=b3" defer></script></body>
 </html>

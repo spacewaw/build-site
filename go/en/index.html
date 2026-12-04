@@ -78,7 +78,7 @@ form{margin-top:16px;display:grid;gap:13px}form>*{min-width:0}
   <div class="ok" id="ok" role="status">
    <h2>Thank you!</h2><p>We’ve got your request. We’ll call you to book the free measurement.</p><a href="tel:+48883013590">Call now · +48 883 013 590</a>
   </div>
-  <p class="rodo">Data controller: SPACE.WAW Sp. z o.o., ul. Nowy Świat 33/13, Warsaw. We use your data only to contact you about the quote.</p>
+  <p class="rodo">Data controller: SPACE.WAW Sp. z o.o., ul. Nowy Świat 33/13, Warsaw. We use your data only to contact you about the quote. This site uses the Meta pixel to measure ads.</p>
  </main>
 </div>
 <script>
@@ -103,10 +103,10 @@ form{margin-top:16px;display:grid;gap:13px}form>*{min-width:0}
   var fd=new FormData(),d={form:'wycena',name:name,phone:phone,address:f.elements['address'].value.trim(),website:f.elements['website'].value,type:S.type,extras:'Standard: '+S.std,message:'Landing reklama /go/'+L+'/ · standard '+S.std,page:location.pathname,lang:L};
   for(var k in U)d[k]=U[k];for(k in d)if(d[k])fd.append(k,d[k]);
   busy=true;btn.disabled=true;btn.textContent=M.sending;
-  fetch(API,{method:'POST',body:fd}).then(function(r){if(r.status===400||r.status===422){busy=false;btn.disabled=false;btn.textContent=BT;err(M.e_phone,f.elements['phone']);return}if(!r.ok)throw r;document.getElementById('formbox').style.display='none';document.getElementById('ok').style.display='block';window.scrollTo(0,0);try{if(window.fbq)fbq('track','Lead')}catch(x){}})
+  fetch(API,{method:'POST',body:fd}).then(function(r){if(r.status===400||r.status===422){busy=false;btn.disabled=false;btn.textContent=BT;err(M.e_phone,f.elements['phone']);return}if(!r.ok)throw r;document.getElementById('formbox').style.display='none';document.getElementById('ok').style.display='block';window.scrollTo(0,0);})
   .catch(function(){busy=false;btn.disabled=false;btn.textContent=BT;err(M.e_net)});
  });
 })();
 </script>
-</body>
+<script src="/assets/px.js?v=b3" defer></script></body>
 </html>
